@@ -20,10 +20,10 @@
 :HL["/best-ecommerce-demo/app/_next/static/media/f15f45d13243c643-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/best-ecommerce-demo/app/_next/static/media/ffe82e8670ea94ea-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/best-ecommerce-demo/app/_next/static/css/c9b6682ccea55070.css","style"]
-:HL["/best-ecommerce-demo/app/_next/static/css/e5c0f8c43387d204.css","style"]
+:HL["/best-ecommerce-demo/app/_next/static/css/d9d1b909fb128317.css","style"]
 5:[["children",{"s":"__PAGE__","h":160}]]
 4:[["children",{"s":{"n":"id","t":"d","k":"6","s":[]},"h":96,"c":"$Q5"}]]
 3:[["children",{"s":"inventory","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"(protected)","h":100,"c":"$Q3"}]]
 1:[["children",{"s":"admin","h":72,"c":"$Q2"}]]
-0:{"b":"vhxFQlFtRIE1psDhGR8sZ","t":{"t":{"s":"","h":24,"c":"$Q1"}}}
+0:{"b":"LpJbLNtG1vkCJy_kr_E36","t":{"t":{"s":"","h":24,"c":"$Q1"}}}
