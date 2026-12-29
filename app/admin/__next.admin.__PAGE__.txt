@@ -1,0 +1,56 @@
+1:"$Sreact.fragment"
+2:"static/chunks/84-a130b86e12767c7a.js"
+3:"static/chunks/7743-b8511c139e308059.js"
+4:"static/chunks/643-16a8db9247673f75.js"
+5:"static/chunks/app/layout-7a74fc0b7b23bd4b.js"
+6:I[67020,["84","$2","7743","$3","643","$4","7177","$5"],"ThemeProvider"]
+7:I[17743,["84","$2","7743","$3","643","$4","7177","$5"],"LocaleProvider"]
+8:I[79885,["84","$2","7743","$3","643","$4","7177","$5"],"DemoBanner"]
+9:"CurrencyProvider"
+a:I[49443,["84","$2","7743","$3","643","$4","7177","$5"],"$9"]
+b:I[88977,[],""]
+c:"static/chunks/app/error-c52744ee49259fa7.js"
+d:I[69050,["84","$2","7743","$3","8039","$c"],"default"]
+e:I[82629,[],""]
+f:"static/chunks/1573-8d158d36bbc2999b.js"
+10:"static/chunks/7557-c25173bac187f087.js"
+11:"static/chunks/7784-3dcb4d43cf6e7211.js"
+12:"static/chunks/2354-f23ee363d284ab54.js"
+13:"static/chunks/app/(invoice)/layout-db5942831d48eb58.js"
+14:I[60084,["84","$2","1573","$f","7557","$10","7743","$3","7784","$11","2354","$12","9300","$13"],""]
+15:I[76560,["84","$2","1573","$f","7557","$10","7743","$3","7784","$11","2354","$12","9300","$13"],"LogoMark"]
+:HL["/best-ecommerce-demo/app/_next/static/css/4b39cad503c12ca5.css","style"]
+:HL["/best-ecommerce-demo/app/_next/static/css/ef2f955ecee052d7.css","style"]
+1b:X
+1f:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L20","p":"$@21","v":null,"s":"$1b"}}]]
+1c:[["children",{"s":"admin","h":96,"d":{"r":"$L1d","p":"$@1e","v":null,"s":"$1b"},"c":"$Q1f"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/best-ecommerce-demo/app/_next/static/css/4b39cad503c12ca5.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/best-ecommerce-demo/app/_next/static/css/ef2f955ecee052d7.css","precedence":"next"}]],["$","html",null,{"lang":"en","dir":"ltr","className":"__variable_45a2e4 __variable_df3d14 __variable_7c82be __variable_23be73 __variable_bb63bf h-full scroll-smooth antialiased","suppressHydrationWarning":true,"children":["$","body",null,{"className":"min-h-full flex flex-col","children":["",["$","$L6",null,{"attribute":"class","defaultTheme":"dark","enableSystem":true,"children":["$","$L7",null,{"initialLocale":"en","children":[["$","$L8",null,{}],["$","$La",null,{"symbol":"৳","children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$d","errorStyles":[],"errorScripts":null,"template":["$","$Le",null,{}],"notFound":[["$","div",null,{"className":"flex min-h-full flex-1 flex-col","children":[["$","header",null,{"className":"border-b border-sand-200 dark:border-sand-800","children":["$","div",null,{"className":"mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 flex h-16 items-center justify-between gap-4","children":[["$","$L14",null,{"href":"/en","aria-label":"All-in-One eCommerce Solution — home","className":"shrink-0","children":["$","span",null,{"className":"flex min-w-0 items-center gap-2","children":[["$","$L15",null,{"className":"h-7 w-7 shrink-0"}],["$","span",null,{"className":"flex min-w-0 flex-col leading-[1.15]","children":[["$","span",null,{"className":"whitespace-nowrap font-display text-sm font-bold uppercase tracking-tight text-maroon-800 sm:text-[15px] dark:text-gold-200","children":"All-in-One"}],["$","span",null,{"className":"whitespace-nowrap text-[8px] font-semibold uppercase tracking-[0.13em] text-gold-600 sm:text-[9px] sm:tracking-[0.16em] dark:text-gold-400","children":"eCommerce Solution"}]]}]]}]}],["$","nav",null,{"aria-label":"Site navigation","className":"flex items-center gap-5","children":[["$","$L14","/",{"href":"/en","className":"text-sm font-medium text-sand-600 hover:text-maroon-700 dark:text-sand-400 dark:hover:text-gold-400","children":"Home"}],["$","$L14","/shop",{"href":"/en/shop","className":"text-sm font-medium text-sand-600 hover:text-maroon-700 dark:text-sand-400 dark:hover:text-gold-400","children":"Shop"}],["$","$L14","/faq",{"href":"/en/faq","className":"text-sm font-medium text-sand-600 hover:text-maroon-700 dark:text-sand-400 dark:hover:text-gold-400","children":"FAQ"}]]}]]}]}],["$","main",null,{"className":"flex flex-1 items-center","children":["$","div",null,{"className":"mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-4 py-24 text-center","children":[["$","p",null,{"className":"font-display text-6xl font-bold text-maroon-700 dark:text-gold-400","children":"404"}],["$","h1",null,{"className":"text-2xl font-bold text-sand-900 dark:text-sand-100","children":"Page not found"}],["$","p",null,{"className":"max-w-sm text-sm leading-6 text-sand-500 dark:text-sand-400","children":"The page you're looking for doesn't exist or may have moved. Browse our collection instead — your next favourite three-piece might be waiting."}],["$","div",null,{"className":"mt-2 flex flex-wrap items-center justify-center gap-3","children":[["$","$L14",null,{"href":"/en","className":"inline-flex items-center justify-center rounded-full bg-gold-500 font-extrabold text-sand-950 px-6 py-3 text-sm font-semibold text-white hover:bg-maroon-800 dark:bg-maroon-600 dark:hover:bg-maroon-500","children":"Back to Home"}],["$","$L14",null,{"href":"/en/shop","className":"inline-flex items-center justify-center rounded-full border border-sand-300 px-6 py-3 text-sm font-semibold text-sand-800 hover:border-maroon-700 hover:text-maroon-700 dark:border-sand-700 dark:text-sand-200 dark:hover:border-gold-400 dark:hover:text-gold-400","children":"Shop the Collection"}]]}],null]}]}],["$","footer",null,{"className":"border-t border-sand-200 py-6 dark:border-sand-800","children":"$L16"}]]}],[]]}]}],"$L17","$L18"]}]}],"$undefined","$L19"]}]}]]}],"p":"$@1a","v":null,"s":"$1b"},"c":"$Q1c"},"h":{"r":"$L22","p":"$@23","v":null,"s":"$1b"}},"u":"$@24","b":"eTB646-z8UVdpO4ZM4cBn"}
+25:I[7391,["84","$2","7743","$3","643","$4","7177","$5"],"DemoPopup"]
+26:I[16469,["84","$2","7743","$3","643","$4","7177","$5"],"DemoApiShim"]
+27:"static/chunks/app/admin/error-4443c6b24e2aba47.js"
+28:I[54495,["4755","$27"],"default"]
+29:"static/chunks/app/admin/layout-fe3f4afb066d9c9c.js"
+2a:I[59464,["7581","$29"],"ToastHost"]
+2c:I[58436,[],"OutletBoundary"]
+2d:"$Sreact.suspense"
+2f:"ViewportBoundary"
+30:I[58436,[],"$2f"]
+31:"MetadataBoundary"
+32:I[58436,[],"$31"]
+33:I[1285,[],"IconMark"]
+16:["$","div",null,{"className":"mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8","children":["$","p",null,{"className":"text-center text-xs text-sand-600 dark:text-sand-500","children":["© ",2026," ","All-in-One eCommerce Solution",". ","All rights reserved."]}]}]
+17:["$","$L25",null,{}]
+18:["$","$L26",null,{}]
+19:["$","script",null,{"src":"https://vibe96.com/js/v96-demo.js","defer":true}]
+1d:["$","$1","c",{"children":[null,["$","div",null,{"className":"h-[calc(100dvh-var(--demo-banner-h,0px))] bg-sand-50 print:h-auto dark:bg-sand-950","children":[["$","$Lb",null,{"parallelRouterKey":"children","error":"$28","errorStyles":[],"errorScripts":null,"template":["$","$Le",null,{}]}],["$","$L2a",null,{}]]}]]}]
+20:["$","$1","c",{"children":["$L2b",null,["$","$L2c",null,{"children":["$","$2d",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]]}]
+22:["$","$1","h",{"children":[null,["$","$L30",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0c0c12"}]]}],["$","$L32",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"All-in-One eCommerce Solution Admin | All-in-One eCommerce Solution"}],["$","meta","1",{"name":"description","content":"All-in-One eCommerce Solution — premium products with product videos, delivered across Bangladesh."}],["$","meta","2",{"name":"author","content":"All-in-One eCommerce Solution"}],["$","link","3",{"rel":"manifest","href":"/best-ecommerce-demo/app/manifest.webmanifest"}],["$","meta","4",{"name":"keywords","content":"All-in-One eCommerce Solution,All-in-One,product videos,online shopping Bangladesh,cash on delivery Bangladesh,premium shopping Bangladesh,Premium Shopping with Product Videos"}],["$","meta","5",{"name":"creator","content":"All-in-One eCommerce Solution"}],["$","meta","6",{"name":"robots","content":"noindex, nofollow"}],["$","meta","7",{"name":"category","content":"Online Shopping"}],["$","link","8",{"rel":"canonical","href":"https://demo.example.com/best-ecommerce-demo/en/"}],["$","link","9",{"rel":"alternate","hrefLang":"en-BD","href":"https://demo.example.com/best-ecommerce-demo/en/"}],["$","link","10",{"rel":"alternate","hrefLang":"bn-BD","href":"https://demo.example.com/best-ecommerce-demo/bn/"}],["$","link","11",{"rel":"alternate","hrefLang":"ar","href":"https://demo.example.com/best-ecommerce-demo/ar/"}],["$","link","12",{"rel":"alternate","hrefLang":"x-default","href":"https://demo.example.com/best-ecommerce-demo/en/"}],["$","meta","13",{"property":"og:title","content":"All-in-One eCommerce Solution"}],["$","meta","14",{"property":"og:description","content":"All-in-One eCommerce Solution — premium products with product videos, delivered across Bangladesh."}],["$","meta","15",{"property":"og:url","content":"https://demo.example.com/best-ecommerce-demo/en/"}],["$","meta","16",{"property":"og:site_name","content":"All-in-One eCommerce Solution"}],["$","meta","17",{"property":"og:locale","content":"en_BD"}],["$","meta","18",{"property":"og:image","content":"https://demo.example.com/best-ecommerce-demo/best-ecommerce-demo/app/opengraph-image?1051ba5dfa7644e3"}],["$","meta","19",{"property":"og:image:type","content":"image/png"}],["$","meta","20",{"property":"og:image:width","content":"1200"}],["$","meta","21",{"property":"og:image:height","content":"630"}],["$","meta","22",{"property":"og:image:alt","content":"Store — premium shopping with product videos"}],["$","meta","23",{"property":"og:type","content":"website"}],["$","meta","24",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","25",{"name":"twitter:title","content":"All-in-One eCommerce Solution"}],["$","meta","26",{"name":"twitter:description","content":"All-in-One eCommerce Solution — premium products with product videos, delivered across Bangladesh."}],["$","meta","27",{"name":"twitter:image","content":"https://demo.example.com/best-ecommerce-demo/opengraph-image"}],["$","link","28",{"rel":"icon","href":"/best-ecommerce-demo/app/icon?106b67ded2c3988c","type":"image/png","sizes":"32x32"}],["$","link","29",{"rel":"apple-touch-icon","href":"/best-ecommerce-demo/app/apple-icon?6533a0f40ccb8fcd","type":"image/png","sizes":"180x180"}],["$","$L33","30",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+2b:E{"digest":"NEXT_REDIRECT;replace;/admin/dashboard;307;"}
+2e:null
+24:true
+1b:300
+1b:C
+1e:"$undefined"
+23:"$undefined"
+21:"$undefined"
+1a:"$undefined"
