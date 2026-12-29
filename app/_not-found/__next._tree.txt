@@ -23,4 +23,4 @@
 :HL["/best-ecommerce-demo/app/_next/static/css/d9d1b909fb128317.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"LpJbLNtG1vkCJy_kr_E36","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"2RkWwDC5eJuGK-NTN2MsU","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

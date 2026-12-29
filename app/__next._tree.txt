@@ -22,4 +22,4 @@
 :HL["/best-ecommerce-demo/app/_next/static/css/c9b6682ccea55070.css","style"]
 :HL["/best-ecommerce-demo/app/_next/static/css/d9d1b909fb128317.css","style"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"LpJbLNtG1vkCJy_kr_E36","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"2RkWwDC5eJuGK-NTN2MsU","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
