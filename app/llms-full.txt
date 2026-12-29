@@ -7,7 +7,7 @@
 - Delivery charge: ৳60 nationwide
 - Address: Dhaka, Bangladesh
 
-- Payment: bKash, Cash on Delivery (manual payment — transaction ID verified before confirmation)
+- Payment: bKash, Paytm, Cash on Delivery (manual payment — transaction ID verified before confirmation)
 
 ## Categories
 

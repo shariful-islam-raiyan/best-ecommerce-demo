@@ -6,7 +6,7 @@
 - Website: https://demo.example.com/best-ecommerce-demo
 - Sells: premium lifestyle products with product videos, delivered across Bangladesh (cash on delivery + manual bKash/Nagad)
 - Delivery charge: ৳60 nationwide
-- Payment: bKash, Cash on Delivery (manual payment — transaction ID verified before confirmation)
+- Payment: bKash, Paytm, Cash on Delivery (manual payment — transaction ID verified before confirmation)
 
 - Address: Dhaka, Bangladesh
 
