@@ -37,7 +37,7 @@ a:[["children",{"s":"confirmation","h":512,"d":{"r":["$","$1","c",{"children":[n
 9:[["children",{"s":{"n":"orderNumber","t":"d","k":"ORD-DEMO-009","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qa"}]]
 5:[["children",{"s":"order","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
 3:[["children",{"s":"(invoice)","h":512,"d":{"r":["$","$1","c",{"children":[null,"$L4"]}],"p":false,"v":null},"c":"$Q5"}]]
-0:{"P":null,"c":["","order","ORD-DEMO-009","confirmation",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/best-ecommerce-demo/app/_next/static/css/c9b6682ccea55070.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/best-ecommerce-demo/app/_next/static/css/08c722dde6088372.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"9QcWUMt4sukInPdi6HNbX"}
+0:{"P":null,"c":["","order","ORD-DEMO-009","confirmation",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/best-ecommerce-demo/app/_next/static/css/c9b6682ccea55070.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/best-ecommerce-demo/app/_next/static/css/08c722dde6088372.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"m7Rq74dqMaWBEUukL2300"}
 18:"static/chunks/84-a130b86e12767c7a.js"
 19:"static/chunks/1573-8d158d36bbc2999b.js"
 1a:"static/chunks/7557-c25173bac187f087.js"
@@ -54,17 +54,17 @@ a:[["children",{"s":"confirmation","h":512,"d":{"r":["$","$1","c",{"children":[n
 26:"static/chunks/app/(invoice)/order/%5BorderNumber%5D/confirmation/page-983860aca1d7bdde.js"
 27:"DemoConfirmation"
 28:I[97835,["84","$18","7743","$1b","486","$26"],"$27"]
-29:"static/chunks/643-16a8db9247673f75.js"
-2a:"static/chunks/app/layout-15696fad8d51c99e.js"
-2b:I[67020,["84","$18","7743","$1b","643","$29","7177","$2a"],"ThemeProvider"]
-2c:I[17743,["84","$18","7743","$1b","643","$29","7177","$2a"],"LocaleProvider"]
-2d:I[79885,["84","$18","7743","$1b","643","$29","7177","$2a"],"DemoBanner"]
+29:"static/chunks/6234-1e727716b1609595.js"
+2a:"static/chunks/app/layout-a755314114dd5282.js"
+2b:I[67020,["84","$18","7743","$1b","6234","$29","7177","$2a"],"ThemeProvider"]
+2c:I[17743,["84","$18","7743","$1b","6234","$29","7177","$2a"],"LocaleProvider"]
+2d:I[79885,["84","$18","7743","$1b","6234","$29","7177","$2a"],"DemoBanner"]
 2e:"CurrencyProvider"
-2f:I[49443,["84","$18","7743","$1b","643","$29","7177","$2a"],"$2e"]
+2f:I[49443,["84","$18","7743","$1b","6234","$29","7177","$2a"],"$2e"]
 30:"static/chunks/app/error-c52744ee49259fa7.js"
 31:I[69050,["84","$18","7743","$1b","8039","$30"],"default"]
-33:I[7391,["84","$18","7743","$1b","643","$29","7177","$2a"],"DemoPopup"]
-34:I[16469,["84","$18","7743","$1b","643","$29","7177","$2a"],"DemoApiShim"]
+33:I[7391,["84","$18","7743","$1b","6234","$29","7177","$2a"],"DemoPopup"]
+34:I[16469,["84","$18","7743","$1b","6234","$29","7177","$2a"],"DemoApiShim"]
 8:C
 4:["$","$L20",null,{"flatDeliveryCharge":60,"freeDeliveryThreshold":null,"children":[["$","$L21",null,{"settings":{"name":"All-in-One eCommerce Solution","tagline":"Premium Shopping with Product Videos","taglineBn":null,"taglineAr":null,"description":"All-in-One eCommerce Solution — premium products with product videos, delivered across Bangladesh.","logoUrl":null,"logoDarkUrl":null,"faviconUrl":null,"phone":null,"email":null,"address":"Dhaka, Bangladesh","businessHours":null,"facebookUrl":"https://www.facebook.com/shariful.islam.raiyan","instagramUrl":"https://www.instagram.com/raiyan.ttm","tiktokUrl":"https://www.tiktok.com/@raiyan.ttm","youtubeUrl":"https://www.youtube.com/@RaiyanTTM","twitterUrl":"https://x.com/RaiyanLegacy","linkedinUrl":"https://www.linkedin.com/in/sharifull-islam-raiyan/","whatsappUrl":"https://wa.me/8801906263064","deliveryCharge":60,"freeDeliveryThreshold":null,"deliveryTimeText":null,"currencySymbol":"৳","primaryColor":null,"maintenanceMode":false,"accentColor":null,"headerBg":null,"footerBg":null,"fontChoice":null}}],["$","main",null,{"className":"flex-1","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}],"$L22",["$","$L23",null,{}],["$","$L24",null,{}],["$","$L25",null,{}]]}]
 d:["$","div",null,{"className":"mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-10","children":["$","$L28",null,{"sample":{"orderNumber":"ORD-DEMO-009","invoiceNumber":"INV-DEMO-009","createdAt":"2026-12-17T11:30:00.000Z","customerName":"Imran Hossain","phone":"01912-345609","address":"Shaheb Bazar, Rajshahi","area":"Shaheb Bazar","city":"Rajshahi","note":null,"items":[{"productName":"Pulse Fitness Band","variant":"Midnight","productPrice":2990,"quantity":1,"subtotal":2990},{"productName":"Amber Attar 12ml","variant":"12ml","productPrice":1590,"quantity":1,"subtotal":1590}],"subtotal":4580,"deliveryCharge":120,"total":4700,"paymentMethodName":"bKash","transactionId":"DEMOTX1008","paymentStatus":"PAID","orderStatus":"DELIVERED"}}]}]
