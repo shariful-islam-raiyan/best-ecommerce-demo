@@ -1,0 +1,44 @@
+# All-in-One eCommerce Solution
+
+> All-in-One eCommerce Solution — premium products with product videos, delivered across Bangladesh.
+
+## Shop facts
+- Website: https://demo.example.com/best-ecommerce-demo
+- Sells: premium lifestyle products with product videos, delivered across Bangladesh (cash on delivery + manual bKash/Nagad)
+- Delivery charge: ৳60 nationwide
+- Payment: bKash, Cash on Delivery (manual payment — transaction ID verified before confirmation)
+
+- Address: Dhaka, Bangladesh
+
+## Categories
+- [Audio](https://demo.example.com/best-ecommerce-demo/en/category/audio): 3 products — Headphones and earbuds with immersive sound.
+- [Fragrance](https://demo.example.com/best-ecommerce-demo/en/category/fragrance): 3 products — Premium perfumes and attars.
+- [Wearables](https://demo.example.com/best-ecommerce-demo/en/category/wearables): 2 products — Smartwatches and everyday tech you wear.
+- [Lifestyle](https://demo.example.com/best-ecommerce-demo/en/category/lifestyle): 3 products — Premium everyday carry and home pieces.
+- [Gifting](https://demo.example.com/best-ecommerce-demo/en/category/gifting): 1 products — Gift-ready sets for the people you love.
+
+## Key pages
+- [Shop all products](https://demo.example.com/best-ecommerce-demo/en/shop)
+- [Categories](https://demo.example.com/best-ecommerce-demo/en/categories)
+- [Delivery & payment info](https://demo.example.com/best-ecommerce-demo/en/delivery)
+- [Refund & return policy](https://demo.example.com/best-ecommerce-demo/en/refund)
+- [Terms of service](https://demo.example.com/best-ecommerce-demo/en/terms)
+- [Privacy policy](https://demo.example.com/best-ecommerce-demo/en/privacy)
+- [FAQ](https://demo.example.com/best-ecommerce-demo/en/faq)
+- [Blog / buying guides](https://demo.example.com/best-ecommerce-demo/en/blog)
+- [Full catalogue in Markdown](https://demo.example.com/best-ecommerce-demo/llms-full.txt)
+- [Sitemap](https://demo.example.com/best-ecommerce-demo/sitemap.xml)
+
+## Products
+- [Aurora Pro Wireless Headphones (Sample)](https://demo.example.com/best-ecommerce-demo/en/product/sample-aurora-pro-headphones): ৳9,990, in stock, Audio
+- [Royal Oud Perfume 100ml (Sample)](https://demo.example.com/best-ecommerce-demo/en/product/sample-royal-oud-perfume): ৳4,990, in stock, Fragrance
+- [ALL-IN-ONE Smartwatch Series 1 (Sample)](https://demo.example.com/best-ecommerce-demo/en/product/sample-all-in-one-smartwatch): ৳7,490, in stock, Wearables
+- [Echo Buds True Wireless (Sample)](https://demo.example.com/best-ecommerce-demo/en/product/sample-echo-buds): ৳4,490, in stock, Audio
+- [Amber Attar 12ml (Sample)](https://demo.example.com/best-ecommerce-demo/en/product/sample-amber-attar): ৳1,590, in stock, Fragrance
+- [Leather Weekender Bag (Sample)](https://demo.example.com/best-ecommerce-demo/en/product/sample-leather-weekender): ৳11,990, in stock, Lifestyle
+- [Ceramic Dinner Set for Six (Sample)](https://demo.example.com/best-ecommerce-demo/en/product/sample-ceramic-dinner-set): ৳5,990, in stock, Lifestyle
+- [Oud & Candle Gift Set (Sample)](https://demo.example.com/best-ecommerce-demo/en/product/sample-gift-set-oud-candle): ৳3,990, in stock, Gifting
+- [Insulated Steel Bottle 750ml (Sample)](https://demo.example.com/best-ecommerce-demo/en/product/sample-steel-bottle): ৳1,190, in stock, Lifestyle
+- [Pulse Fitness Band (Sample)](https://demo.example.com/best-ecommerce-demo/en/product/sample-fitness-band): ৳2,990, in stock, Wearables
+- [Studio Bookshelf Speaker (Sample)](https://demo.example.com/best-ecommerce-demo/en/product/sample-studio-speaker): ৳6,490, in stock, Audio
+- [Rose Mist Body Spray (Sample)](https://demo.example.com/best-ecommerce-demo/en/product/sample-rose-mist): ৳1,290, out of stock, Fragrance

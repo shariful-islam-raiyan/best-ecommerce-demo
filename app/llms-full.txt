@@ -1,0 +1,18 @@
+# All-in-One eCommerce Solution — full catalogue
+
+> All-in-One eCommerce Solution — premium products with product videos, delivered across Bangladesh.
+
+## Shop facts
+- Website: https://demo.example.com/best-ecommerce-demo/en (also /bn Bangla, /ar Arabic)
+- Delivery charge: ৳60 nationwide
+- Address: Dhaka, Bangladesh
+
+- Payment: bKash, Cash on Delivery (manual payment — transaction ID verified before confirmation)
+
+## Categories
+
+- [Audio](https://demo.example.com/best-ecommerce-demo/en/category/audio): 3 products — Headphones and earbuds with immersive sound.
+- [Fragrance](https://demo.example.com/best-ecommerce-demo/en/category/fragrance): 3 products — Premium perfumes and attars.
+- [Wearables](https://demo.example.com/best-ecommerce-demo/en/category/wearables): 2 products — Smartwatches and everyday tech you wear.
+- [Lifestyle](https://demo.example.com/best-ecommerce-demo/en/category/lifestyle): 3 products — Premium everyday carry and home pieces.
+- [Gifting](https://demo.example.com/best-ecommerce-demo/en/category/gifting): 1 products — Gift-ready sets for the people you love.

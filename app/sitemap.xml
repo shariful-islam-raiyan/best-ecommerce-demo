@@ -1,0 +1,993 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://best-ecommerce-demo.example.com/en</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en" />
+<changefreq>daily</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en" />
+<changefreq>daily</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en" />
+<changefreq>daily</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/shop</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/shop" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/shop" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/shop" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/shop" />
+<changefreq>daily</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/shop</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/shop" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/shop" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/shop" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/shop" />
+<changefreq>daily</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/shop</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/shop" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/shop" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/shop" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/shop" />
+<changefreq>daily</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/categories</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/categories" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/categories" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/categories" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/categories" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/categories</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/categories" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/categories" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/categories" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/categories" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/categories</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/categories" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/categories" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/categories" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/categories" />
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/blog</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/blog" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/blog" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/blog" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/blog" />
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/blog</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/blog" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/blog" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/blog" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/blog" />
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/blog</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/blog" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/blog" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/blog" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/blog" />
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/faq</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/faq" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/faq" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/faq" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/faq" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/faq</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/faq" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/faq" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/faq" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/faq" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/faq</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/faq" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/faq" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/faq" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/faq" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/privacy</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/privacy" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/privacy" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/privacy" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/privacy" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/privacy</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/privacy" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/privacy" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/privacy" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/privacy" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/privacy</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/privacy" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/privacy" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/privacy" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/privacy" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/terms</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/terms" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/terms" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/terms" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/terms" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/terms</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/terms" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/terms" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/terms" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/terms" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/terms</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/terms" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/terms" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/terms" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/terms" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/refund</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/refund" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/refund" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/refund" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/refund" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/refund</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/refund" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/refund" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/refund" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/refund" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/refund</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/refund" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/refund" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/refund" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/refund" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/delivery</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/delivery" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/delivery" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/delivery" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/delivery" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/delivery</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/delivery" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/delivery" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/delivery" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/delivery" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/delivery</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/delivery" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/delivery" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/delivery" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/delivery" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/cookies</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/cookies" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/cookies" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/cookies" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/cookies" />
+<changefreq>monthly</changefreq>
+<priority>0.4</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/cookies</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/cookies" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/cookies" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/cookies" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/cookies" />
+<changefreq>monthly</changefreq>
+<priority>0.4</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/cookies</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/cookies" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/cookies" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/cookies" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/cookies" />
+<changefreq>monthly</changefreq>
+<priority>0.4</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/category/audio</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/audio" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/audio" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/audio" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/audio" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/category/audio</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/audio" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/audio" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/audio" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/audio" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/category/audio</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/audio" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/audio" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/audio" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/audio" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/category/fragrance</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/fragrance" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/fragrance" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/fragrance" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/fragrance" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/category/fragrance</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/fragrance" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/fragrance" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/fragrance" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/fragrance" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/category/fragrance</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/fragrance" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/fragrance" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/fragrance" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/fragrance" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/category/wearables</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/wearables" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/wearables" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/wearables" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/wearables" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/category/wearables</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/wearables" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/wearables" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/wearables" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/wearables" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/category/wearables</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/wearables" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/wearables" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/wearables" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/wearables" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/category/lifestyle</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/lifestyle" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/lifestyle" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/lifestyle" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/lifestyle" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/category/lifestyle</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/lifestyle" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/lifestyle" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/lifestyle" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/lifestyle" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/category/lifestyle</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/lifestyle" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/lifestyle" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/lifestyle" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/lifestyle" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/category/gifting</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/gifting" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/gifting" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/gifting" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/gifting" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/category/gifting</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/gifting" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/gifting" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/gifting" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/gifting" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/category/gifting</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/category/gifting" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/category/gifting" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/category/gifting" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/category/gifting" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/product/sample-aurora-pro-headphones</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-aurora-pro-headphones" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-aurora-pro-headphones" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-aurora-pro-headphones" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-aurora-pro-headphones" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-aurora-pro-headphones.webp</image:loc>
+</image:image>
+<lastmod>2026-12-23T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/product/sample-aurora-pro-headphones</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-aurora-pro-headphones" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-aurora-pro-headphones" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-aurora-pro-headphones" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-aurora-pro-headphones" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-aurora-pro-headphones.webp</image:loc>
+</image:image>
+<lastmod>2026-12-23T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/product/sample-aurora-pro-headphones</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-aurora-pro-headphones" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-aurora-pro-headphones" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-aurora-pro-headphones" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-aurora-pro-headphones" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-aurora-pro-headphones.webp</image:loc>
+</image:image>
+<lastmod>2026-12-23T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/product/sample-royal-oud-perfume</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-royal-oud-perfume" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-royal-oud-perfume" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-royal-oud-perfume" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-royal-oud-perfume" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-royal-oud-perfume.webp</image:loc>
+</image:image>
+<lastmod>2026-12-20T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/product/sample-royal-oud-perfume</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-royal-oud-perfume" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-royal-oud-perfume" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-royal-oud-perfume" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-royal-oud-perfume" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-royal-oud-perfume.webp</image:loc>
+</image:image>
+<lastmod>2026-12-20T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/product/sample-royal-oud-perfume</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-royal-oud-perfume" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-royal-oud-perfume" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-royal-oud-perfume" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-royal-oud-perfume" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-royal-oud-perfume.webp</image:loc>
+</image:image>
+<lastmod>2026-12-20T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/product/sample-all-in-one-smartwatch</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-all-in-one-smartwatch" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-all-in-one-smartwatch" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-all-in-one-smartwatch" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-all-in-one-smartwatch" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-all-in-one-smartwatch.webp</image:loc>
+</image:image>
+<lastmod>2026-12-17T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/product/sample-all-in-one-smartwatch</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-all-in-one-smartwatch" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-all-in-one-smartwatch" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-all-in-one-smartwatch" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-all-in-one-smartwatch" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-all-in-one-smartwatch.webp</image:loc>
+</image:image>
+<lastmod>2026-12-17T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/product/sample-all-in-one-smartwatch</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-all-in-one-smartwatch" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-all-in-one-smartwatch" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-all-in-one-smartwatch" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-all-in-one-smartwatch" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-all-in-one-smartwatch.webp</image:loc>
+</image:image>
+<lastmod>2026-12-17T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/product/sample-echo-buds</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-echo-buds" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-echo-buds" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-echo-buds" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-echo-buds" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-echo-buds.webp</image:loc>
+</image:image>
+<lastmod>2026-12-14T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/product/sample-echo-buds</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-echo-buds" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-echo-buds" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-echo-buds" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-echo-buds" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-echo-buds.webp</image:loc>
+</image:image>
+<lastmod>2026-12-14T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/product/sample-echo-buds</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-echo-buds" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-echo-buds" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-echo-buds" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-echo-buds" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-echo-buds.webp</image:loc>
+</image:image>
+<lastmod>2026-12-14T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/product/sample-amber-attar</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-amber-attar" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-amber-attar" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-amber-attar" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-amber-attar" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-amber-attar.webp</image:loc>
+</image:image>
+<lastmod>2026-12-11T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/product/sample-amber-attar</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-amber-attar" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-amber-attar" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-amber-attar" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-amber-attar" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-amber-attar.webp</image:loc>
+</image:image>
+<lastmod>2026-12-11T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/product/sample-amber-attar</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-amber-attar" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-amber-attar" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-amber-attar" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-amber-attar" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-amber-attar.webp</image:loc>
+</image:image>
+<lastmod>2026-12-11T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/product/sample-leather-weekender</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-leather-weekender" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-leather-weekender" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-leather-weekender" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-leather-weekender" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-leather-weekender.webp</image:loc>
+</image:image>
+<lastmod>2026-12-08T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/product/sample-leather-weekender</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-leather-weekender" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-leather-weekender" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-leather-weekender" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-leather-weekender" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-leather-weekender.webp</image:loc>
+</image:image>
+<lastmod>2026-12-08T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/product/sample-leather-weekender</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-leather-weekender" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-leather-weekender" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-leather-weekender" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-leather-weekender" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-leather-weekender.webp</image:loc>
+</image:image>
+<lastmod>2026-12-08T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/product/sample-ceramic-dinner-set</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-ceramic-dinner-set" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-ceramic-dinner-set" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-ceramic-dinner-set" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-ceramic-dinner-set" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-ceramic-dinner-set.webp</image:loc>
+</image:image>
+<lastmod>2026-12-05T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/product/sample-ceramic-dinner-set</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-ceramic-dinner-set" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-ceramic-dinner-set" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-ceramic-dinner-set" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-ceramic-dinner-set" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-ceramic-dinner-set.webp</image:loc>
+</image:image>
+<lastmod>2026-12-05T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/product/sample-ceramic-dinner-set</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-ceramic-dinner-set" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-ceramic-dinner-set" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-ceramic-dinner-set" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-ceramic-dinner-set" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-ceramic-dinner-set.webp</image:loc>
+</image:image>
+<lastmod>2026-12-05T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/product/sample-gift-set-oud-candle</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-gift-set-oud-candle" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-gift-set-oud-candle" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-gift-set-oud-candle" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-gift-set-oud-candle" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-gift-set-oud-candle.webp</image:loc>
+</image:image>
+<lastmod>2026-12-02T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/product/sample-gift-set-oud-candle</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-gift-set-oud-candle" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-gift-set-oud-candle" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-gift-set-oud-candle" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-gift-set-oud-candle" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-gift-set-oud-candle.webp</image:loc>
+</image:image>
+<lastmod>2026-12-02T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/product/sample-gift-set-oud-candle</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-gift-set-oud-candle" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-gift-set-oud-candle" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-gift-set-oud-candle" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-gift-set-oud-candle" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-gift-set-oud-candle.webp</image:loc>
+</image:image>
+<lastmod>2026-12-02T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/product/sample-steel-bottle</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-steel-bottle" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-steel-bottle" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-steel-bottle" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-steel-bottle" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-steel-bottle.webp</image:loc>
+</image:image>
+<lastmod>2026-11-29T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/product/sample-steel-bottle</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-steel-bottle" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-steel-bottle" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-steel-bottle" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-steel-bottle" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-steel-bottle.webp</image:loc>
+</image:image>
+<lastmod>2026-11-29T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/product/sample-steel-bottle</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-steel-bottle" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-steel-bottle" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-steel-bottle" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-steel-bottle" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-steel-bottle.webp</image:loc>
+</image:image>
+<lastmod>2026-11-29T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/product/sample-fitness-band</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-fitness-band" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-fitness-band" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-fitness-band" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-fitness-band" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-fitness-band.webp</image:loc>
+</image:image>
+<lastmod>2026-11-26T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/product/sample-fitness-band</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-fitness-band" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-fitness-band" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-fitness-band" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-fitness-band" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-fitness-band.webp</image:loc>
+</image:image>
+<lastmod>2026-11-26T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/product/sample-fitness-band</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-fitness-band" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-fitness-band" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-fitness-band" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-fitness-band" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-fitness-band.webp</image:loc>
+</image:image>
+<lastmod>2026-11-26T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/product/sample-studio-speaker</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-studio-speaker" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-studio-speaker" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-studio-speaker" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-studio-speaker" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-studio-speaker.webp</image:loc>
+</image:image>
+<lastmod>2026-11-23T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/product/sample-studio-speaker</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-studio-speaker" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-studio-speaker" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-studio-speaker" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-studio-speaker" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-studio-speaker.webp</image:loc>
+</image:image>
+<lastmod>2026-11-23T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/product/sample-studio-speaker</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-studio-speaker" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-studio-speaker" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-studio-speaker" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-studio-speaker" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-studio-speaker.webp</image:loc>
+</image:image>
+<lastmod>2026-11-23T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/product/sample-rose-mist</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-rose-mist" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-rose-mist" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-rose-mist" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-rose-mist" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-rose-mist.webp</image:loc>
+</image:image>
+<lastmod>2026-11-20T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/product/sample-rose-mist</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-rose-mist" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-rose-mist" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-rose-mist" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-rose-mist" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-rose-mist.webp</image:loc>
+</image:image>
+<lastmod>2026-11-20T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/product/sample-rose-mist</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/product/sample-rose-mist" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/product/sample-rose-mist" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/product/sample-rose-mist" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/product/sample-rose-mist" />
+<image:image>
+<image:loc>https://best-ecommerce-demo.example.com/images/products/sample-rose-mist.webp</image:loc>
+</image:image>
+<lastmod>2026-11-20T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/blog/how-to-choose-headphones</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/blog/how-to-choose-headphones" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/blog/how-to-choose-headphones" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/blog/how-to-choose-headphones" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/blog/how-to-choose-headphones" />
+<lastmod>2026-12-25T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/blog/how-to-choose-headphones</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/blog/how-to-choose-headphones" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/blog/how-to-choose-headphones" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/blog/how-to-choose-headphones" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/blog/how-to-choose-headphones" />
+<lastmod>2026-12-25T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/blog/how-to-choose-headphones</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/blog/how-to-choose-headphones" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/blog/how-to-choose-headphones" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/blog/how-to-choose-headphones" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/blog/how-to-choose-headphones" />
+<lastmod>2026-12-25T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/blog/oud-perfume-guide</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/blog/oud-perfume-guide" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/blog/oud-perfume-guide" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/blog/oud-perfume-guide" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/blog/oud-perfume-guide" />
+<lastmod>2026-12-20T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/blog/oud-perfume-guide</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/blog/oud-perfume-guide" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/blog/oud-perfume-guide" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/blog/oud-perfume-guide" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/blog/oud-perfume-guide" />
+<lastmod>2026-12-20T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/blog/oud-perfume-guide</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/blog/oud-perfume-guide" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/blog/oud-perfume-guide" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/blog/oud-perfume-guide" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/blog/oud-perfume-guide" />
+<lastmod>2026-12-20T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/blog/cash-on-delivery-guide</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/blog/cash-on-delivery-guide" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/blog/cash-on-delivery-guide" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/blog/cash-on-delivery-guide" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/blog/cash-on-delivery-guide" />
+<lastmod>2026-12-14T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/blog/cash-on-delivery-guide</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/blog/cash-on-delivery-guide" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/blog/cash-on-delivery-guide" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/blog/cash-on-delivery-guide" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/blog/cash-on-delivery-guide" />
+<lastmod>2026-12-14T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/blog/cash-on-delivery-guide</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/blog/cash-on-delivery-guide" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/blog/cash-on-delivery-guide" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/blog/cash-on-delivery-guide" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/blog/cash-on-delivery-guide" />
+<lastmod>2026-12-14T11:30:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/en/about</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/about" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/about" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/about" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/about" />
+<changefreq>weekly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/bn/about</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/about" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/about" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/about" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/about" />
+<changefreq>weekly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://best-ecommerce-demo.example.com/ar/about</loc>
+<xhtml:link rel="alternate" hreflang="en-BD" href="https://best-ecommerce-demo.example.com/en/about" />
+<xhtml:link rel="alternate" hreflang="bn-BD" href="https://best-ecommerce-demo.example.com/bn/about" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://best-ecommerce-demo.example.com/ar/about" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://best-ecommerce-demo.example.com/en/about" />
+<changefreq>weekly</changefreq>
+<priority>0.5</priority>
+</url>
+</urlset>
