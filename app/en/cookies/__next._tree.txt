@@ -20,8 +20,8 @@
 :HL["/best-ecommerce-demo/app/_next/static/media/f15f45d13243c643-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/best-ecommerce-demo/app/_next/static/media/ffe82e8670ea94ea-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/best-ecommerce-demo/app/_next/static/css/c9b6682ccea55070.css","style"]
-:HL["/best-ecommerce-demo/app/_next/static/css/d9d1b909fb128317.css","style"]
+:HL["/best-ecommerce-demo/app/_next/static/css/8eb209d46895d75e.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"cookies","h":64,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":["_not-found","_global-error","order","admin","apple-icon","demo","icon","llms-full.txt","llms.txt","manifest.webmanifest","opengraph-image","robots.txt","sitemap.xml"]},"h":4,"c":"$Q2"}]]
-0:{"b":"2RkWwDC5eJuGK-NTN2MsU","t":{"t":{"s":"","h":24,"c":"$Q1"}}}
+0:{"b":"P75nYVSJhRYk1rx837e6l","t":{"t":{"s":"","h":24,"c":"$Q1"}}}
