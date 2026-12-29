@@ -24,4 +24,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"faq","h":64,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":["_not-found","_global-error","order","admin","apple-icon","demo","icon","llms-full.txt","llms.txt","manifest.webmanifest","opengraph-image","robots.txt","sitemap.xml"]},"h":4,"c":"$Q2"}]]
-0:{"b":"LpJbLNtG1vkCJy_kr_E36","t":{"t":{"s":"","h":24,"c":"$Q1"}}}
+0:{"b":"2RkWwDC5eJuGK-NTN2MsU","t":{"t":{"s":"","h":24,"c":"$Q1"}}}
